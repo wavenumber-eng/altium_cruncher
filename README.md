@@ -1,3 +1,14 @@
+﻿> [!IMPORTANT]
+> **This repository has moved and is archived.**
+>
+> As of release **`2026.11.26` (gobblerito)**, `altium-cruncher` (`acr`) is maintained, tested, documented, and released alongside `altium-monkey` in **[`wavenumber-eng/altium_monkey`](https://github.com/wavenumber-eng/altium_monkey)** (`apps/altium_cruncher/`).
+>
+> - **New repository:** https://github.com/wavenumber-eng/altium_monkey
+> - **CLI documentation:** https://wavenumber-eng.github.io/altium_monkey/cli/
+> - **PyPI package (unchanged):** `uv tool install altium-cruncher` / `uvx --from altium-cruncher acr --help`
+> - **Issues & PRs:** https://github.com/wavenumber-eng/altium_monkey/issues
+
+---
 # Altium Cruncher
 
 Command-line tools for working with Altium projects, schematics, boards and
